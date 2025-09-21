@@ -1,0 +1,33 @@
+.summary-section {
+    text-align: left;
+    margin-top: 20px;
+}
+
+.summary-item {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.dark-mode .summary-item {
+    border-color: #444;
+}
+
+.summary-item h3 {
+    color: #3f51b5;
+    margin-bottom: 5px;
+}
+
+.summary-item p {
+    margin: 5px 0;
+}
+
+.summary-item .correct {
+    color: green;
+    font-weight: bold;
+}
+
+.summary-item .incorrect {
+    color: red;
+    font-weight: bold;
+}
